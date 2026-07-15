@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get a perfect smile with Dr Smile. Pain-free treatments, dental implants, veneers, and teeth whitening. Book your free consultation today.">
+    <meta name="keywords" content="Dentist, Dental Clinic, Dr Smile, Teeth Whitening, Dental Implants, Veneers, Orthodontics">
+    <title>Dr Smile | Premium Dental Clinic</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* CSS VARIABLES */
+        :root {
+            --primary: #005B96;
+            --primary-dark: #004270;
+            --secondary: #EBF4FA;
+            --accent: #25D366; /* WhatsApp Green */
+            --accent-hover: #1EBE57;
+            --text-dark: #333333;
+            --text-light: #666666;
+            --white: #FFFFFF;
+            --bg-light: #F8F9FA;
+            --shadow-sm: 0 4px 6px rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 10px 20px rgba(0, 0, 0, 0.08);
+            --shadow-lg: 0 15px 30px rgba(0, 0, 0, 0.12);
+            --transition: all 0.3s ease;
+        }
+
+        /* RESET & BASE */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            color: var(--text-dark);
+            background-color: var(--white);
+            line-height: 1.6;
+            overflow-x: hidden;
+            padding-bottom: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* TYPOGRAPHY */
+        h1, h2, h3, h4 {
+            color: var(--primary-dark);
+            line-height: 1.2;
+            margin-bottom: 15px;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        p {
+            color: var(--text-light);
+            margin-bottom: 15px;
+        }
+
+        /* BUTTONS */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 28px;
+            border-radius: 50px;
+            font-weight: 600;
+            text-decoration: none;
+            cursor: pointer;
+            transition: var(--transition);
+            border: 2px solid transparent;
+            gap: 10px;
+            font-size: 1rem;
+        }
+
+        .btn-primary {
+            background-color: var(--primary);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-dark);
+            box-shadow: var(--shadow-md);
+            transform: translateY(-2px);
+        }
+
+        .btn-whatsapp {
+            background-color: var(--accent);
+            color: var(--white);
+        }
+
+        .btn-whatsapp:hover {
+            background-color: var(--accent-hover);
+            box-shadow: var(--shadow-md);
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            border-color: var(--primary);
+            color: var(--primary);
+            background: transparent;
+        }
+
+        .btn-outline:hover {
+            background-color: var(--primary);
+            color: var(--white);
+        }
+
+        .btn-white {
+            background-color: var(--white);
+            color: var(--primary);
+        }
+
+        .btn-white:hover {
+            background-color: var(--bg-light);
+            box-shadow: var(--shadow-md);
+            transform: translateY(-2px);
+        }
+
+        /* HEADER */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: var(--shadow-sm);
+            z-index: 1000;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: var(--transition);
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--primary);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        /* NAV SOCIAL ICONS (بالألوان الثابتة في الـ Header) */
+        .nav-social-icons {
+            display: flex;
+            gap: 15px; 
+            align-items: center;
+            margin-left: 10px; 
+            border-left: 2px solid var(--secondary);
+            padding-left: 15px;
+        }
+
+        .nav-social-icons a {
+            font-size: 1.3rem; 
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .nav-social-icons a:hover {
+            transform: scale(1.15);
+            opacity: 0.8;
+        }
+
+        .nav-social-icons .fb { color: #1877F2; } 
+        .nav-social-icons .ig { color: #E4405F; } 
+        .nav-social-icons .tg { color: #0088cc; } 
+
+        .mobile-menu-btn {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--primary);
+        }
+
+        /* LAYOUT SECTIONS */
+        section {
+            padding: 80px 5%;
+        }
+
+        /* 1. HERO SECTION */
+        .hero {
+            padding-top: 150px;
+            background: linear-gradient(135deg, var(--bg-light) 0%, var(--secondary) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            min-height: 100vh;
+        }
+
+        .hero-content {
+            flex: 1;
+            max-width: 600px;
+        }
+
+        .hero-content h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            color: var(--primary-dark);
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            color: var(--text-light);
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .hero-image {
+            flex: 1;
+            position: relative;
+        }
+
+        .hero-image img {
+            border-radius: 20px;
+            box-shadow: var(--shadow-lg);
+            width: 100%;
+            max-width: 600px;
+        }
+
+        /* 2. TRUST BAR */
+        .trust-bar {
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 40px 5%;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px;
+            text-align: center;
+        }
+
+        .trust-item i {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            color: var(--secondary);
+        }
+
+        .trust-item h3 {
+            color: var(--white);
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+        }
+
+        .trust-item p {
+            color: var(--secondary);
+            font-size: 0.9rem;
+            margin: 0;
+        }
+
+        /* 3. SERVICES SECTION */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+            border-top: 4px solid var(--primary);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .service-card h3 {
+            font-size: 1.4rem;
+        }
+
+        .service-buttons {
+            margin-top: auto;
+            display: flex;
+            gap: 10px;
+            padding-top: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .service-buttons .btn {
+            flex: 1;
+            padding: 10px 15px;
+            font-size: 0.9rem;
+        }
+
+        /* 4. BEFORE & AFTER */
+        .ba-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        .ba-card {
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            background: var(--white);
+        }
+
+        .ba-images {
+            display: flex;
+        }
+
+        .ba-images > div {
+            flex: 1;
+            position: relative;
+        }
+
+        .ba-images img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .ba-label {
+            position: absolute;
+            bottom: 10px;
+            left: 10px;
+            background: rgba(0, 0, 0, 0.6);
+            color: var(--white);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .ba-card-text {
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* 5. TESTIMONIALS */
+        .testimonials {
+            background-color: var(--bg-light);
+        }
+
+        .test-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .test-card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .stars {
+            color: #FFD700;
+            margin-bottom: 15px;
+        }
+
+        .quote-icon {
+            color: var(--secondary);
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        .patient-name {
+            font-weight: 600;
+            color: var(--primary-dark);
+            margin-top: 15px;
+            display: block;
+        }
+
+        /* 6. ABOUT DOCTOR */
+        .about {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .about-img {
+            flex: 1;
+        }
+
+        .about-img img {
+            border-radius: 20px;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .about-content {
+            flex: 1;
+        }
+
+        .about-list {
+            list-style: none;
+            margin-top: 20px;
+        }
+
+        .about-list li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-weight: 500;
+        }
+
+        .about-list i {
+            color: var(--accent);
+            font-size: 1.2rem;
+            background: rgba(37, 211, 102, 0.1);
+            padding: 10px;
+            border-radius: 50%;
+        }
+
+        /* 7. PAIN POINTS */
+        .pain-points {
+            background-color: var(--secondary);
+            border-radius: 30px;
+            margin: 0 5%;
+            padding: 60px 5%;
+        }
+
+        .pain-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .pain-card {
+            background: var(--white);
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: var(--shadow-sm);
+            text-align: center;
+        }
+
+        .pain-card i {
+            font-size: 2.5rem;
+            color: var(--accent);
+            margin-bottom: 15px;
+        }
+
+        .pain-card h4 {
+            color: var(--text-dark);
+            font-size: 1.1rem;
+        }
+
+        /* 8. SPECIAL OFFER */
+        .special-offer {
+            margin: 80px 5%;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            border-radius: 20px;
+            padding: 60px 5%;
+            text-align: center;
+            color: var(--white);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .special-offer h2 {
+            color: var(--white);
+            margin-bottom: 20px;
+        }
+
+        .special-offer p {
+            color: var(--secondary);
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+
+        /* 9. FINAL CTA */
+        .final-cta {
+            text-align: center;
+            padding: 100px 5%;
+            background-color: var(--bg-light);
+        }
+
+        .final-cta h2 {
+            font-size: 3rem;
+        }
+
+        .final-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        /* BOTTOM SOCIAL ICONS (الأيقونات الجديدة تحت الزراير) */
+        .bottom-social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 40px; /* مسافة بينها وبين الزراير */
+        }
+
+        .bottom-social-icons a {
+            font-size: 2rem; /* كبرت الحجم هنا عشان المساحة الفاضية */
+            transition: var(--transition);
+        }
+
+        .bottom-social-icons a:hover {
+            transform: scale(1.15);
+            opacity: 0.8;
+        }
+
+        .bottom-social-icons .fb { color: #1877F2; } 
+        .bottom-social-icons .ig { color: #E4405F; } 
+        .bottom-social-icons .tg { color: #0088cc; }
+
+        /* 10. FOOTER & STICKY ELEMENTS */
+        footer {
+            background-color: var(--text-dark);
+            color: var(--white);
+            text-align: center;
+            padding: 40px 5%;
+        }
+
+        footer p {
+            color: var(--text-light);
+            margin: 0;
+        }
+
+        /* Floating WhatsApp */
+        .floating-wa {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: var(--accent);
+            color: var(--white);
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            box-shadow: var(--shadow-lg);
+            z-index: 1000;
+            transition: var(--transition);
+            text-decoration: none;
+        }
+
+        .floating-wa:hover {
+            transform: scale(1.1);
+            background-color: var(--accent-hover);
+        }
+
+        /* Mobile Bottom Bar */
+        .mobile-bottom-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: var(--white);
+            box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+            z-index: 1001;
+        }
+
+        .mobile-bottom-bar a {
+            flex: 1;
+            text-align: center;
+            padding: 15px 5px;
+            color: var(--text-dark);
+            text-decoration: none;
+            font-size: 0.8rem;
+            font-weight: 600;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 5px;
+            border-right: 1px solid var(--bg-light);
+        }
+
+        .mobile-bottom-bar a:last-child {
+            border-right: none;
+        }
+
+        .mobile-bottom-bar a i {
+            font-size: 1.2rem;
+        }
+
+        .mb-book {
+            background-color: var(--primary);
+            color: var(--white) !important;
+        }
+
+        .mb-wa {
+            color: var(--accent) !important;
+        }
+
+        /* ANIMATIONS */
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+
+        .animate-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* RESPONSIVE DESIGN */
+        @media (max-width: 992px) {
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                padding-top: 120px;
+            }
+            .hero-buttons {
+                justify-content: center;
+            }
+            .about {
+                flex-direction: column;
+            }
+            .hero-content h1 {
+                font-size: 2.8rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links, .header-btn {
+                display: none;
+            }
+            .mobile-menu-btn {
+                display: block;
+            }
+            .hero-content h1 {
+                font-size: 2.2rem;
+            }
+            body {
+                padding-bottom: 70px; /* Space for mobile bar */
+            }
+            .mobile-bottom-bar {
+                display: flex;
+            }
+            .floating-wa {
+                bottom: 90px; /* Push above mobile bar */
+                right: 20px;
+                width: 50px;
+                height: 50px;
+                font-size: 1.5rem;
+            }
+            .pain-points {
+                margin: 0;
+                border-radius: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header id="header">
+        <a href="#" class="logo">
+            <i class="fa-solid fa-tooth"></i> Dr Smile
+        </a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#before-after">Results</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li class="nav-social-icons">
+                <a href="https://www.facebook.com/share/17VC2X6Ajj/" target="_blank" class="fb" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://www.instagram.com/____ahmed_elsayed____?igsh=MWltaXp5OGRkd2MwMA==" target="_blank" class="ig" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://t.me/dr_ahmedelsayed1" target="_blank" class="tg" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+            </li>
+        </ul>
+        <a href="#book" class="btn btn-primary header-btn">Book Now</a>
+        <i class="fa-solid fa-bars mobile-menu-btn"></i>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content animate-on-scroll">
+            <h1>Smile With Confidence Again</h1>
+            <p>Get a perfect smile with pain-free treatments and the latest technology – fast, safe, and guaranteed results from your first visit.</p>
+            <div class="hero-buttons">
+                <a href="#book" class="btn btn-primary">
+                    <i class="fa-regular fa-calendar-check"></i> Book Your Appointment Now
+                </a>
+                <a href="https://wa.me/+201015625920" class="btn btn-whatsapp" target="_blank">
+                    <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+                </a>
+            </div>
+        </div>
+        <div class="hero-image animate-on-scroll">
+            <img src="dr-ahmed.jpg" alt="Dr Ahmed Elsayed - Dr Smile Clinic">
+        </div>
+    </section>
+
+    <section class="trust-bar" id="trust">
+        <div class="trust-item animate-on-scroll">
+            <i class="fa-solid fa-face-smile-beam"></i>
+            <h3>5000+</h3>
+            <p>Successful Cases</p>
+        </div>
+        <div class="trust-item animate-on-scroll" style="transition-delay: 0.1s;">
+            <i class="fa-solid fa-user-doctor"></i>
+            <h3>10+ Years</h3>
+            <p>Of Experience</p>
+        </div>
+        <div class="trust-item animate-on-scroll" style="transition-delay: 0.2s;">
+            <i class="fa-solid fa-microscope"></i>
+            <h3>Advanced</h3>
+            <p>Dental Technology</p>
+        </div>
+        <div class="trust-item animate-on-scroll" style="transition-delay: 0.3s;">
+            <i class="fa-solid fa-camera-retro"></i>
+            <h3>Real Results</h3>
+            <p>Proven Before & After</p>
+        </div>
+    </section>
+
+    <section id="services">
+        <h2 class="animate-on-scroll">Our Premium Services</h2>
+        <div class="services-grid">
+            <div class="service-card animate-on-scroll">
+                <i class="fa-solid fa-wand-magic-sparkles service-icon"></i>
+                <h3>Teeth Whitening</h3>
+                <p>Achieve a brighter, radiant smile in just one fast and safe session.</p>
+                <div class="service-buttons">
+                    <a href="#services" class="btn btn-outline">Learn More</a>
+                    <a href="#book" class="btn btn-primary">Book Now</a>
+                </div>
+            </div>
+            <div class="service-card animate-on-scroll">
+                <i class="fa-solid fa-tooth service-icon"></i>
+                <h3>Dental Implants</h3>
+                <p>A permanent, natural-looking solution for missing teeth. Eat and smile freely.</p>
+                <div class="service-buttons">
+                    <a href="#services" class="btn btn-outline">Learn More</a>
+                    <a href="#book" class="btn btn-primary">Book Now</a>
+                </div>
+            </div>
+            <div class="service-card animate-on-scroll">
+                <i class="fa-regular fa-face-smile service-icon"></i>
+                <h3>Veneers</h3>
+                <p>Get the ultimate Hollywood smile with custom-made, durable dental veneers.</p>
+                <div class="service-buttons">
+                    <a href="#services" class="btn btn-outline">Learn More</a>
+                    <a href="#book" class="btn btn-primary">Book Now</a>
+                </div>
+            </div>
+            <div class="service-card animate-on-scroll">
+                <i class="fa-solid fa-arrows-to-circle service-icon"></i>
+                <h3>Orthodontics</h3>
+                <p>Perfectly aligned teeth with modern, invisible, and comfortable braces.</p>
+                <div class="service-buttons">
+                    <a href="#services" class="btn btn-outline">Learn More</a>
+                    <a href="#book" class="btn btn-primary">Book Now</a>
+                </div>
+            </div>
+            <div class="service-card animate-on-scroll">
+                <i class="fa-solid fa-shield-halved service-icon"></i>
+                <h3>Root Canal</h3>
+                <p>Save your natural tooth with our completely pain-free root canal treatment.</p>
+                <div class="service-buttons">
+                    <a href="#services" class="btn btn-outline">Learn More</a>
+                    <a href="#book" class="btn btn-primary">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="before-after" style="background-color: var(--bg-light);">
+        <h2 class="animate-on-scroll">See the Difference Yourself</h2>
+        <div class="ba-grid">
+            <div class="ba-card animate-on-scroll">
+                <div class="ba-images">
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1590625692695-17726c507c34?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Before">
+                        <span class="ba-label">Before</span>
+                    </div>
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1522845015757-50bce044e5da?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="After">
+                        <span class="ba-label" style="background: var(--accent);">After</span>
+                    </div>
+                </div>
+                <div class="ba-card-text">
+                    <h4>Veneers & Whitening</h4>
+                    <p>Complete smile makeover in just 2 visits.</p>
+                </div>
+            </div>
+            <div class="ba-card animate-on-scroll">
+                <div class="ba-images">
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Before">
+                        <span class="ba-label">Before</span>
+                    </div>
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="After">
+                        <span class="ba-label" style="background: var(--accent);">After</span>
+                    </div>
+                </div>
+                <div class="ba-card-text">
+                    <h4>Orthodontics</h4>
+                    <p>Perfect alignment achieved in 12 months.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+        <h2 class="animate-on-scroll">What Our Patients Say</h2>
+        <div class="test-grid">
+            <div class="test-card animate-on-scroll">
+                <i class="fa-solid fa-quote-left quote-icon"></i>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p>"I was terrified of the dentist, but Dr Smile changed everything. The root canal was literally pain-free. Highly recommended!"</p>
+                <span class="patient-name">- Sarah Jenkins</span>
+            </div>
+            <div class="test-card animate-on-scroll" style="transition-delay: 0.1s;">
+                <i class="fa-solid fa-quote-left quote-icon"></i>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p>"Got my veneers done here and I can't stop smiling. The staff is welcoming and the technology is top-notch."</p>
+                <span class="patient-name">- Michael T.</span>
+            </div>
+            <div class="test-card animate-on-scroll" style="transition-delay: 0.2s;">
+                <i class="fa-solid fa-quote-left quote-icon"></i>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p>"The best dental clinic I’ve ever visited. Booking via WhatsApp was so easy and I got my appointment the very next day."</p>
+                <span class="patient-name">- Emma R.</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="about-img animate-on-scroll">
+            <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Dr Smile Dentist">
+        </div>
+        <div class="about-content animate-on-scroll">
+            <h2>Why Choose Dr Smile?</h2>
+            <p>We believe that a trip to the dentist should be a relaxing, positive experience. Our clinic combines world-class expertise with a comforting environment to give you the smile you deserve.</p>
+            <ul class="about-list">
+                <li><i class="fa-solid fa-check"></i> 10+ Years of specialized dental experience</li>
+                <li><i class="fa-solid fa-check"></i> State-of-the-art modern equipment</li>
+                <li><i class="fa-solid fa-check"></i> Comfort-first, anxiety-free approach</li>
+                <li><i class="fa-solid fa-check"></i> High-quality materials with lasting results</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="pain-points" id="fears">
+        <h2 class="animate-on-scroll" style="margin-bottom: 10px;">Overcome Your Dental Fears</h2>
+        <p class="animate-on-scroll" style="text-align: center; max-width: 600px; margin: 0 auto;">We understand your concerns. Here is how we make your visit stress-free.</p>
+        <div class="pain-grid">
+            <div class="pain-card animate-on-scroll">
+                <i class="fa-solid fa-hand-holding-medical"></i>
+                <h4>Afraid of dental pain?</h4>
+                <p>We use modern, needle-free anesthesia techniques to ensure you feel absolutely nothing during your treatment.</p>
+            </div>
+            <div class="pain-card animate-on-scroll" style="transition-delay: 0.1s;">
+                <i class="fa-regular fa-face-frown-open"></i>
+                <h4>Not confident about your smile?</h4>
+                <p>Our cosmetic experts design a custom smile just for your facial structure, letting you preview results before we start.</p>
+            </div>
+            <div class="pain-card animate-on-scroll" style="transition-delay: 0.2s;">
+                <i class="fa-solid fa-bolt"></i>
+                <h4>Sudden tooth pain?</h4>
+                <p>We leave daily slots open for emergencies. Contact us immediately and we’ll get you out of pain today.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="special-offer animate-on-scroll" id="offer">
+        <h2>Limited-Time Offer!</h2>
+        <p>Book your appointment today to get a <strong>Free Consultation</strong> plus a <strong>20% Discount</strong> on your first session.</p>
+        <a href="#book" class="btn btn-white btn-lg" style="padding: 15px 40px; font-size: 1.2rem;">
+            Claim Offer & Book Now
+        </a>
+    </section>
+
+    <section class="final-cta" id="book">
+        <h2 class="animate-on-scroll">Don’t wait… your new smile is waiting for you</h2>
+        <p class="animate-on-scroll">Choose the most convenient way to reach us and start your journey today.</p>
+        
+        <div class="final-buttons animate-on-scroll">
+            <a href="tel:+201015625920" class="btn btn-outline">
+                <i class="fa-solid fa-phone"></i> Call Now
+            </a>
+            <a href="https://wa.me/+201015625920" class="btn btn-whatsapp" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i> WhatsApp
+            </a>
+            <a href="#book" class="btn btn-primary">
+                <i class="fa-regular fa-calendar"></i> Book Appointment
+            </a>
+        </div>
+
+        <div class="bottom-social-icons animate-on-scroll">
+            <a href="https://www.facebook.com/share/17VC2X6Ajj/" target="_blank" class="fb" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.instagram.com/____ahmed_elsayed____?igsh=MWltaXp5OGRkd2MwMA==" target="_blank" class="ig" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://t.me/dr_ahmedelsayed1" target="_blank" class="tg" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+        </div>
+
+    </section>
+
+    <footer>
+        <h3 style="color: white; margin-bottom: 10px;"><i class="fa-solid fa-tooth"></i> Dr Smile</h3>
+        <p>&copy; 2026 Dr Smile Dental Clinic. All Rights Reserved.</p>
+    </footer>
+
+    <a href="https://wa.me/+201015625920" class="floating-wa" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <nav class="mobile-bottom-bar">
+        <a href="tel:+201015625920">
+            <i class="fa-solid fa-phone"></i>
+            Call
+        </a>
+        <a href="https://wa.me/+201015625920" class="mb-wa" target="_blank">
+            <i class="fa-brands fa-whatsapp"></i>
+            WhatsApp
+        </a>
+        <a href="#book" class="mb-book">
+            <i class="fa-regular fa-calendar-check"></i>
+            Book
+        </a>
+    </nav>
+
+    <script>
+        // Header Scroll Effect
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.style.padding = '10px 5%';
+                header.style.boxShadow = '0 4px 10px rgba(0,0,0,0.1)';
+            } else {
+                header.style.padding = '15px 5%';
+                header.style.boxShadow = '0 4px 6px rgba(0, 0, 0, 0.05)';
+            }
+        });
+
+        // Intersection Observer for Scroll Animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: "0px 0px -50px 0px"
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-on-scroll').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Simple Mobile Menu Toggle
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const navLinks = document.querySelector('.nav-links');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            if (navLinks.style.display === 'flex') {
+                navLinks.style.display = 'none';
+            } else {
+                navLinks.style.display = 'flex';
+                navLinks.style.flexDirection = 'column';
+                navLinks.style.position = 'absolute';
+                navLinks.style.top = '100%';
+                navLinks.style.left = '0';
+                navLinks.style.width = '100%';
+                navLinks.style.backgroundColor = '#fff';
+                navLinks.style.padding = '20px';
+                navLinks.style.boxShadow = '0 10px 10px rgba(0,0,0,0.1)';
+            }
+        });
+    </script>
+</body>
+</html>
